@@ -29,7 +29,7 @@ echo [3/3] Проверка
 python -c "import statsforecast; print('Готово: statsforecast', statsforecast.__version__)" || goto :fail
 echo.
 echo Всё установлено. Запускайте start.bat
-pause
+if not defined SF_NOPAUSE pause
 exit /b 0
 :fail
 echo.
